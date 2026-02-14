@@ -35,7 +35,9 @@ public class question1 {
             System.out.println("The total average is: " + totalAverage + "°C");
         } else {
             System.out.println("No experiment");
+            System.out.println("Try again");
         }
+
     }
 }
 
