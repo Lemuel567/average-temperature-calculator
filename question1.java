@@ -1,6 +1,8 @@
 
 import java.util.Scanner;
 
+
+
 public class question1 {
 
 
@@ -9,15 +11,15 @@ public class question1 {
         Scanner input = new Scanner(System.in);
         double sum_of_average = 0;
 
-        System.out.print("Enter the numbper of experiment: ");
+        System.out.print("Enter the number of experiment: ");
         int numExperiment = input.nextInt();
 
         if (numExperiment > 0) {
             for (int i = 1; i <= numExperiment; i++) {
-                System.out.print("Provide the temperature for morning in degree celcius: ");
+                System.out.print("Provide the temperature for morning: ");
                 double morningTemp = input.nextDouble();
 
-                System.out.print("Provide the temperature for evening in degree celcius: ");
+                System.out.print("Provide the temperature for evening: ");
                 double eveningTemp = input.nextDouble();
 
                 double averageTemp = (morningTemp + eveningTemp) / 2;
@@ -35,7 +37,7 @@ public class question1 {
             System.out.println("The total average is: " + totalAverage + "°C");
         } else {
             System.out.println("No experiment");
-            System.out.println("Try again");
+            System.out.println("You can try again");
         }
 
     }
