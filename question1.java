@@ -2,16 +2,17 @@
 import java.util.Scanner;
 
 
-
 public class question1 {
 
 
     public static void main(String[] args) {
 
-        Scanner input = new Scanner(System.in);
-        double sum_of_average = 0;
 
-        System.out.print("Enter the number of experiment: ");
+
+        double sum_of_average = 0;
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter the number of experiment you want: ");
         int numExperiment = input.nextInt();
 
         if (numExperiment > 0) {
